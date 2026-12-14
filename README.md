@@ -1,4 +1,4 @@
-📘 Python Program: Find Duplicate Elements in a List
+### 📘 Python Program: Find Duplicate Elements in a List
 
 
 📌 Overview
