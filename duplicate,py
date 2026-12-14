@@ -9,3 +9,4 @@ for num in lst:
         seen.add(num)
 
 print(duplicates)
+
