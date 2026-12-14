@@ -1,12 +1,12 @@
 ### 📘 Python Program: Find Duplicate Elements in a List
 
-
 ### 📌 Overview
 
 This Python program finds duplicate elements in a list.
 A duplicate means a value that appears more than once.
 
-⚙️ Source Code
+### ⚙️ Source Code
+
 lst = [1, 2, 3, 2, 4, 1]
 seen = set()
 duplicates = set()
